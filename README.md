@@ -60,6 +60,8 @@ Portuguese native · English C1 · Spanish B1 · French A2
 ## Recently updated
 
 <!-- RECENT:START -->
+- [Computer Science ENSEA LAB](https://github.com/Arthurpmarinho/Computer_Science-ENSEA-LAB), updated 2026-12-07
+- [Advanced FPGA Arthur Ana 2026](https://github.com/Arthurpmarinho/Advanced_FPGA_Arthur_Ana_2026), updated 2026-11-30
 - [Capital Rocket Team avionics](https://github.com/Arthurpmarinho/capital-rocket-team-avionics), updated 2026-11-16
 - [VHDL labs (ENSEA)](https://github.com/Arthurpmarinho/FPGA_ENSEA), updated 2026-11-15
 - [Bluetooth elevator controller](https://github.com/Arthurpmarinho/Trabalho-final-Eletronica-Embarcada), updated 2026-10-31
